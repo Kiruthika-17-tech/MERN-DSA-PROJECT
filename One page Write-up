@@ -1,0 +1,26 @@
+Safe Route Predictor: Citizen-Powered Road Safety Navigation System
+
+
+1. Problem Statement
+
+Daily commuters across Indian cities, industrial corridors, and highways face severe safety risks—especially after dusk and during monsoon seasons. Broken streetlights, isolated service roads, waterlogged subways, and unguarded highway merge points put two-wheeler riders, pedestrians, and late-shift workers at high risk of accidents and crime. Currently, travelers have no real-time visibility into how safe a street actually is before entering it.
+
+2. Existing Solutions & Their Limitations
+
+• Speed-Only Navigation Apps (Google Maps, Apple Maps): Existing platforms calculate routes almost exclusively based on shortest distance and live traffic congestion. They frequently divert commuters through dark, narrow, or unpatrolled interior shortcuts just to save two or three minutes.
+• Static Crime & Accident Records: Traffic Police accident blackspot lists and municipal streetlight audits exist in isolated PDFs or government portals, meaning everyday travelers cannot view them dynamically while planning a trip.
+• Reactive Emergency Apps: Most personal safety apps only help after an emergency happens (via an SOS button) rather than preventing danger by guiding users onto safer roads beforehand.
+
+3. Our Proposed Solution (Why It Is Better Than Existing Models)
+
+Safe Route Predictor shifts navigation from "fastest route" to "safest route" by combining real-world physical infrastructure data, live environmental signals, and citizen reporting into one unified web platform:
+• Proactive Spatial Route Scoring (1.0 – 10.0): Using Haversine geospatial math, our engine scans every 600-meter stretch of candidate routes against nearby safety layers and color-codes paths into Safe (Green), Moderate (Amber), and High Risk (Red).
+• Transparent Decision Breakdown: Unlike black-box map algorithms, every route displays clear reason tags (such as 24/7 Safe Haven nearby, Police Blackspot, Waterlogging Zone, or Unlit Road) so users understand why a path is recommended.
+• Multi-Factor Indian Road Intelligence: Combines time-of-day risk, streetlight brightness (Lux sensor input), active commuter crowd presence, monsoon waterlogging alerts, and 24/7 Safe Havens (police booths, petrol pumps, metro hubs).
+• Integrated Prevention + Emergency Response: Pairs preventive safe routing with live browser GPS tracking (Location ON), a community-verified Safety Feed, and one-tap SOS alerts pre-loaded with Indian emergency helplines (112, 1091, 1033).
+
+4. Why This Is Impactful & Useful
+
+• Protects Vulnerable Commuters: Empowers women, students, late-shift factory/IT workers, and two-wheeler riders across India to avoid isolated, unlit, or flood-prone stretches at night.
+• Encourages Civic Accountability: Turns everyday travelers into verified Road Scouts who can flag broken streetlamps, potholes, and blackspots—creating live, actionable safety data for both fellow citizens and local civic authorities.
+• Accessible & Hardware-Friendly: Runs directly in any mobile or desktop web browser without requiring expensive vehicle sensors or heavy app downloads.
